@@ -1,7 +1,7 @@
 # Pay Check
 
 ## Description
-This is my first Python program. It prints a message to the screen.
+This program evaluates the amount of pay the user will receive, including overtime.
 
 ## Skills practiced:
 - Using If and nested If statements
