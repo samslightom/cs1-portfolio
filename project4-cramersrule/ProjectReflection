@@ -1,20 +1,20 @@
 # Project Reflection
 
 ## Project Name
-Username and Password program
+CramersRule program
 
 ## Why I Chose This Project
-- I Chose this project because it shows my ability to read in and evaluate a text file.
+- I Chose this project because it shows my ability to create 2 dimensional lists
 
 ## What I Learned
-- This program allowed me to learn reading and writing in text files into code.
+- This program allowed me to learn matrices and how they operate.
 
 ## Hardest Part
-- The hardest part for me was lining up the correct usernames with their respective passwords.
-
+- The hardest part for me was setting up the equation in the function that allows the program to run smoothly.
 ## What I Would Improve
-- I would add more notes and comments as it makes my code easier to follow.
+- I would condense the equation in my function so the user can read what is happening.
 
 ## Skills Demonstrated
-- Reading in text files
-- assigning text file elements to lists
+- Linear Equations in code
+- 2 dimensional lists
+- Use of Matrices
